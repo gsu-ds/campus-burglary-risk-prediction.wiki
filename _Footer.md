@@ -1,0 +1,1 @@
+Georgia State University - Data Science Capstone: Group 3 (Joshua Pina, Robin Wu, Gunn Madan, Harini Mohan)
