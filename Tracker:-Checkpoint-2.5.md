@@ -1,5 +1,5 @@
-# Week of November 9-15, 202
-`Please add your updates, edits, and changes for the week of November 9-15, 2025`
+# Week of November 16-21, 202
+`Please add your updates, edits, and changes for the week of November 16-21, 2025`
 
 
 
